@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gimpcli"
+version = "0.1.0"
+description = "Batch image processing through headless GIMP (Script-Fu)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest", "pillow"]
+
+[project.scripts]
+gimpcli = "gimpcli.cli:main"
+
+[tool.setuptools]
+packages = ["gimpcli"]
